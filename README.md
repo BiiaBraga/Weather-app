@@ -42,3 +42,17 @@ Instale com:
 npm install express axios cors dotenv react react-dom
 npm install -D typescript ts-node nodemon vite @vitejs/plugin-react @types/node @types/express @types/react @types/react-dom
 ```
+
+# ▶️ Como executar
+
+Execute os comandos abaixo em dois terminais diferentes.
+
+Frontend:
+```bash
+npm run dev:frontend
+```
+
+Backend:
+```bash
+npm run dev:server
+```
